@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "CredLens",
+  "description": "Passive credibility overlay for hiring ecosystems. Detect LinkedIn job postings, extract signals, send observations, and inject credibility insights.",
+  "version": "0.1.0",
+  "permissions": ["storage", "scripting", "tabs", "activeTab"],
+  "host_permissions": [
+    "https://www.linkedin.com/jobs/*",
+    "https://www.linkedin.com/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/jobs/*"],
+      "js": ["content-script.js"]
+    }
+  ],
+  "action": {
+    "default_title": "CredLens"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "credlens-extension",
+  "version": "0.1.0",
+  "description": "CredLens browser extension MVP for LinkedIn job credibility insights.",
+  "scripts": {
+    "validate-manifest": "echo Manifest validation is manual for MV3; use Chrome/Edge extension loader.",
+    "lint": "echo No lint configured"
+  },
+  "author": "CredLens Team",
+  "license": "MIT"
+}
