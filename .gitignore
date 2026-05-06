@@ -1,0 +1,60 @@
+# Python virtual environments
+**/.venv/
+**/venv/
+
+# Python bytecode
+*.py[cod]
+*$py.class
+__pycache__/
+
+# Python packaging
+*.egg-info/
+.eggs/
+.python-version
+
+# Node.js dependencies
+**/node_modules/
+
+# Node build outputs
+**/dist/
+**/build/
+**/.parcel-cache/
+**/.next/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.code-workspace
+
+# Python test caches
+.pytest_cache/
+
+# Local IDE / workspace metadata
+*.swp
+*~
+
+# Chrome extension build output
+*.crx
+
+# Coverage
+htmlcov/
+coverage.xml
+.coverage
+
+# Misc
+*.sqlite3
